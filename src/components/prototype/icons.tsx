@@ -1,13 +1,14 @@
 import type { Actor } from "@/lib/steps";
+import { cn } from "cn";
 
 export function ActorGlyph({
   actor,
-  className = "",
+  className,
 }: {
   actor: Actor;
   className?: string;
 }) {
-  const common = `size-full ${className}`;
+  const common = cn("size-full", className);
   switch (actor) {
     case "user":
       return (

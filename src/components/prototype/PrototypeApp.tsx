@@ -87,7 +87,9 @@ export function PrototypeApp() {
           <div className="ov-actors" aria-label="Actors in this step">
             {step.actors.map((actor) => (
               <span key={actor} className={`ov-actor-pill ${ACTOR_META[actor].tone}`}>
-                <ActorGlyph actor={actor} className="size-4" />
+                <span className="size-4 shrink-0">
+                  <ActorGlyph actor={actor} />
+                </span>
                 {ACTOR_META[actor].label}
               </span>
             ))}
