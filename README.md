@@ -1,12 +1,14 @@
-# OpenVerify Age Verification Prototype
+# OpenVerify Guided Prototype
 
-Interactive web prototype of the **OpenVerify** age-verification protocol from `prototype-ver1.pptx`.
+A website-based guided simulation of the **OpenVerify** age-verification user flow from `prototype-ver1.pptx`.
 
-Walk through three phases:
+You play the viewer across three surfaces:
 
-1. **Request** — a platform age-gates content and routes an Age Verification Request to OpenVerify.
-2. **Issuance** — the user wallet collects government ID + selfie; Issuance produces an `ageOver18` credential.
-3. **Presentation** — the wallet returns a ZKP; OpenVerify checks trust/revocation and returns a decision to the platform.
+1. **StreamHouse** — browse the catalog and hit an 18+ premiere  
+2. **OpenVerify** — coordinator validates the request and later verifies the proof  
+3. **Wallet** — approve the request, capture ID + selfie, store `ageOver18`, generate a ZKP  
+
+A coach panel on the left explains each step and advances the journey.
 
 ## Run locally
 
@@ -15,12 +17,12 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Next.js (defaults to port **3457**).
+Open the URL Next.js prints (port **3457**).
 
 ## How to use
 
-- Use **Back / Continue** (or each step’s primary action) to move through the protocol.
-- Jump phases with the **Phase 1 / 2 / 3** controls in the header.
-- **Restart** returns to the age-restricted platform gate.
+- Follow the left **guide** prompts, or click highlighted UI (for example the locked Night Harbor title).
+- Phase chips in the header show Request → Issuance → Presentation progress.
+- **Restart** returns to the orientation screen.
 
-This is a front-end walkthrough only — no real identity, wallet, or cryptographic services are called.
+This is a front-end walkthrough only — no real identity, wallet, or cryptography runs.

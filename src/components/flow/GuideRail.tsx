@@ -1,0 +1,62 @@
+"use client";
+
+import { Button } from "@/components/ui/button";
+import { Progress } from "@/components/ui/progress";
+import type { FlowStep } from "@/lib/flow";
+import { FLOW } from "@/lib/flow";
+import { ChevronRight, RotateCcw } from "lucide-react";
+
+export function GuideRail({
+  step,
+  index,
+  busy,
+  onPrimary,
+  onSecondary,
+  onRestart,
+}: {
+  step: FlowStep;
+  index: number;
+  busy?: boolean;
+  onPrimary: () => void;
+  onSecondary?: () => void;
+  onRestart: () => void;
+}) {
+  const progress = ((index + 1) / FLOW.length) * 100;
+  const phaseLabel =
+    step.phase === 0 ? "Orientation" : `Phase ${step.phase}`;
+
+  return (
+    <aside className="guide-rail">
+      <div className="guide-rail-top">
+        <p className="guide-kicker">{phaseLabel}</p>
+        <h2>{step.guideTitle}</h2>
+        <p className="guide-body">{step.guideBody}</p>
+        <div className="guide-tip">{step.tip}</div>
+      </div>
+
+      <div className="guide-rail-bottom">
+        <div className="guide-progress-meta">
+          <span>
+            Step {index + 1} of {FLOW.length}
+          </span>
+          <button type="button" className="guide-restart" onClick={onRestart}>
+            <RotateCcw className="size-3.5" />
+            Restart
+          </button>
+        </div>
+        <Progress value={progress} className="h-1.5" />
+        <div className="guide-actions">
+          {step.secondaryLabel && onSecondary ? (
+            <Button variant="outline" size="lg" onClick={onSecondary} disabled={busy}>
+              {step.secondaryLabel}
+            </Button>
+          ) : null}
+          <Button size="lg" onClick={onPrimary} disabled={busy}>
+            {busy ? "Working…" : step.primaryLabel}
+            {!busy ? <ChevronRight data-icon="inline-end" /> : null}
+          </Button>
+        </div>
+      </div>
+    </aside>
+  );
+}

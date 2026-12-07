@@ -1,5 +1,5 @@
-import { PrototypeApp } from "@/components/prototype/PrototypeApp";
+import { FlowApp } from "@/components/flow/FlowApp";
 
 export default function Home() {
-  return <PrototypeApp />;
+  return <FlowApp />;
 }

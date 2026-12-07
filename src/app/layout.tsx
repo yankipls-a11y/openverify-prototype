@@ -15,9 +15,9 @@ const body = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "OpenVerify · Age Verification Prototype",
+  title: "OpenVerify · Guided Age Verification Prototype",
   description:
-    "Interactive prototype of the OpenVerify age verification flow: request, issuance, and zero-knowledge presentation.",
+    "Guided website prototype that simulates the OpenVerify user flow: StreamHouse age gate, wallet issuance, and zero-knowledge proof.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
