@@ -304,6 +304,18 @@
   margin-top: 0.85rem;
 }
 
+.guide-rail-bottom {
+  position: sticky;
+  bottom: 0;
+  padding-top: 0.35rem;
+  background: linear-gradient(180deg, transparent, color-mix(in srgb, white 92%, transparent) 18%);
+}
+
+.guide-rail {
+  max-height: calc(100vh - 5.5rem);
+  overflow: auto;
+}
+
 .flow-stage {
   min-height: 560px;
   animation: stage-in 0.4s ease both;
