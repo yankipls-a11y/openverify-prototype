@@ -100,7 +100,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Capture government ID",
     guideBody:
       "The local application photographs the ID on your device. The image stays in memory - it is not uploaded to StreamHouse or OpenVerify.",
-    tip: "section 6.2 step 3 - Capture",
     primaryLabel: "Capture ID",
     newUserOnly: true,
   },
@@ -111,7 +110,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Capture live selfies",
     guideBody:
       "Move the phone through high and low angles so a still photo or replayed video cannot pass. Motion sensing confirms the angle changed.",
-    tip: "section 4.1.1 - Angle prompts",
     primaryLabel: "Capture selfies",
     newUserOnly: true,
   },
@@ -122,7 +120,7 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Checks run on the device",
     guideBody:
       "On device: verify the ID document, match selfies to the ID photo, read birthdate in memory, and decide pass or fail for 18+. A fail issues nothing.",
-    tip: "section 6.2 step 4 - On-device checks",
+    tip: "On-device checks",
     primaryLabel: "Run checks",
     newUserOnly: true,
   },
@@ -133,7 +131,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Save the pass - discard the rest",
     guideBody:
       "Images and the exact birthdate are deleted. Only a pass result remains to request a credential.",
-    tip: "section 6.2 step 5 - Save and discard",
     primaryLabel: "Discard sensitive data",
     newUserOnly: true,
   },
@@ -144,7 +141,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "OpenVerify issues the credential",
     guideBody:
       "AnonCreds issuance: offer -> wallet request with a blinded link secret -> issuer signs ageOver18 and validUntil -> wallet stores the signed credential.",
-    tip: "section 6.2 step 6 - section 5.3 Issuance",
     primaryLabel: "Continue issuance",
     newUserOnly: true,
   },
@@ -155,7 +151,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Credential stored in the wallet",
     guideBody:
       "The wallet holds ageOver18: 1 and validUntil (month precision). No name, birthdate, or ID number is in the credential.",
-    tip: "section 5.4 - Credential format",
     primaryLabel: "Return to StreamHouse",
     newUserOnly: true,
   },

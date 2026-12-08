@@ -172,7 +172,7 @@ export function FlowApp() {
           <div>
             <p className="flow-brand-name">OpenVerify</p>
             <p className="flow-brand-sub">
-              Prototype version 2 - report section 6.2 / section 6.3
+              Prototype version 2
               {hasCredential ? " - returning user" : ""}
             </p>
           </div>

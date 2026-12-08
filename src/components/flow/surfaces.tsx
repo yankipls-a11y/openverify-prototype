@@ -315,15 +315,14 @@ export function WalletSurface({
           <>
             <h2>Discarding sensitive data</h2>
             <p className="phone-copy">
-              Images and the exact birthdate are wiped. A coarse 5-year range may remain
-              for processing; the issuer only needs the pass result.
+              Images and the exact birthdate are wiped. Only a pass result remains
+              to request a credential.
             </p>
             <div className="discard-grid">
               <div className="is-gone">ID image - deleted</div>
               <div className="is-gone">Selfies - deleted</div>
               <div className="is-gone">Exact DoB - deleted</div>
               <div className="is-kept">Pass result - kept</div>
-              <div className="is-kept">5-year range - temporary</div>
             </div>
           </>
         ) : null}
