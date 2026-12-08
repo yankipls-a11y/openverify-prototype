@@ -79,7 +79,7 @@ export function PlatformSurface({
             <p>
               {stepId === "ask-again"
                 ? "You have a credential now. Request the 18+ area so the platform can send a presentation request."
-                : "Age-restricted premieres need an OpenVerify proof - not your birthday."}
+                : "Age-restricted premieres need a proof you are over 18."}
             </p>
           </section>
 
@@ -134,8 +134,8 @@ export function PlatformSurface({
             </div>
             <h2>This area needs an age check</h2>
             <p>
-              StreamHouse points you to your OpenVerify wallet. Complete verification
-              there - the platform only learns pass or fail later.
+              StreamHouse points you to your OpenVerify wallet to complete
+              verification there.
             </p>
             <div className="gate-tags">
               <Badge variant="secondary">No birthdate collected</Badge>

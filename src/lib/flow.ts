@@ -90,7 +90,7 @@ export const FLOW: FlowStep[] = [
     phase: 2,
     guideTitle: "Consent before anything is scanned",
     guideBody:
-      "Nothing is captured until you agree. The notice covers on-device ID/selfie checks and that images are deleted after the pass/fail decision (FR-09).",
+      "Nothing is captured until you agree. The consent notice covers on-device ID/selfie checks and that images are deleted after the verification decision (pass/fail).",
     tip: "section 6.2 step 2 - Consent",
     primaryLabel: "I agree - continue",
     newUserOnly: true,
@@ -134,7 +134,7 @@ export const FLOW: FlowStep[] = [
     phase: 2,
     guideTitle: "Save the pass - discard the rest",
     guideBody:
-      "Images and the exact birthdate are deleted. Only a pass result (plus a coarse 5-year age range for processing) remains to request a credential.",
+      "Images and the exact birthdate are deleted. Only a pass result remains to request a credential.",
     tip: "section 6.2 step 5 - Save and discard",
     primaryLabel: "Discard sensitive data",
     newUserOnly: true,
