@@ -11,7 +11,7 @@ export function IntroSurface() {
         <div className="intro-mark" aria-hidden>
           <ActorGlyph actor="openverify" />
         </div>
-        <p className="surface-kicker">INFO 4190 · §6.2 / §6.3 walkthrough</p>
+        <p className="surface-kicker">Prototype version 2 · §6.2 / §6.3</p>
         <h1>Prove you’re 18+ without handing over your birthday</h1>
         <p>
           New users get a credential once with on-device ID + selfie checks. Returning
