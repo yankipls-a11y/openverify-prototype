@@ -32,7 +32,7 @@ export type FlowStep = {
   phase: 0 | 1 | 2 | 3;
   guideTitle: string;
   guideBody: string;
-  tip: string;
+  tip?: string;
   primaryLabel: string;
   secondaryLabel?: string;
   /** Skip when the user already has a stored credential (section 6.3). */
@@ -60,7 +60,7 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Open age-restricted content",
     guideBody:
       "StreamHouse is the demo platform. Night Harbor needs an 18+ check before it unlocks.",
-    tip: "section 6.2 - Platform asks for an age check",
+    tip: "Platform asks for an age check",
     primaryLabel: "Open Night Harbor (18+)",
   },
   {
@@ -70,7 +70,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "A check is needed",
     guideBody:
       "The platform shows that this area needs an age check and points you to your wallet. It never asks for your birthday.",
-    tip: "section 6.2 step 1 - Frontend",
     primaryLabel: "Open wallet",
   },
   {
@@ -80,7 +79,7 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Choose how to get a credential",
     guideBody:
       "Three issuance routes exist in the design. This prototype walks the main one: ID and selfie match. The other two stay visible but disabled.",
-    tip: "section 4.1 - ID + selfie is the primary route",
+    tip: "Choose verification route",
     primaryLabel: "Use ID and selfie",
     newUserOnly: true,
   },
@@ -91,7 +90,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Consent before anything is scanned",
     guideBody:
       "Nothing is captured until you agree. The consent notice covers on-device ID/selfie checks and that images are deleted after the verification decision (pass/fail).",
-    tip: "section 6.2 step 2 - Consent",
     primaryLabel: "I agree - continue",
     newUserOnly: true,
   },

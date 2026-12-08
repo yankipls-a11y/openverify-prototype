@@ -38,7 +38,7 @@ export function GuideRail({
         <p className="guide-kicker">{phaseLabel}</p>
         <h2>{step.guideTitle}</h2>
         <p className="guide-body">{step.guideBody}</p>
-        <div className="guide-tip">{step.tip}</div>
+        {step.tip ? <div className="guide-tip">{step.tip}</div> : null}
       </div>
 
       <div className="guide-rail-bottom">
