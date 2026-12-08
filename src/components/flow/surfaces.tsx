@@ -78,7 +78,7 @@ export function PlatformSurface({
             </h2>
             <p>
               {stepId === "ask-again"
-                ? "You have a credential now. Request the 18+ area so the platform can send a presentation request."
+                ? "You have a credential now. Click on the 18+ area so the platform can send a presentation request."
                 : "Age-restricted premieres need a proof you are over 18."}
             </p>
           </section>
@@ -373,8 +373,7 @@ export function WalletSurface({
           <>
             <h2>Approve age proof?</h2>
             <p className="phone-copy">
-              StreamHouse wants a proof for this session. Your birthday stays in the
-              wallet.
+              StreamHouse wants a proof for this session.
             </p>
             <div className="wallet-claim">
               <span className="size-10 shrink-0 text-[var(--ov-deep)]">

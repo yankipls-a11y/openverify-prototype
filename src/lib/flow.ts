@@ -69,7 +69,7 @@ export const FLOW: FlowStep[] = [
     phase: 1,
     guideTitle: "A check is needed",
     guideBody:
-      "The platform shows that this area needs an age check and points you to your wallet. It never asks for your birthday.",
+      "The platform shows that this area needs an age check and points you to your wallet.",
     primaryLabel: "Open wallet",
   },
   {
@@ -161,7 +161,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Ask for the 18+ area again",
     guideBody:
       "With a credential in the wallet, Sam requests Night Harbor again. The platform prepares a presentation request - it still never sees the ID.",
-    tip: "section 6.2 step 7 - Ask again",
     primaryLabel: "Request access again",
   },
   {
@@ -171,7 +170,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Platform sends a presentation request",
     guideBody:
       "The request includes a one-time number (nonce), two predicates (ageOver18 >= 1 and validUntil not expired), and a verifier chosen from the signed trust registry.",
-    tip: "section 4.2 - section 5.5 Presentation request",
     primaryLabel: "Send to wallet",
   },
   {
@@ -181,7 +179,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Wallet checks the verifier",
     guideBody:
       "Before approving, the wallet loads the signed trust registry over HTTPS, checks OpenVerify’s signature, and confirms the named verifier is listed.",
-    tip: "section 6.2 step 8 - Check the verifier",
     primaryLabel: "Verifier looks good",
   },
   {
@@ -191,7 +188,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Approve the proof request",
     guideBody:
       "Sam approves sharing a proof of Age >= 18 for this session. The wallet will not reveal name, birthdate, or which issuance route was used.",
-    tip: "section 6.2 step 8 - User approval",
     primaryLabel: "Approve proof",
   },
   {
@@ -201,7 +197,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Build the zero-knowledge proof",
     guideBody:
       "The wallet builds a ZKP tied to the nonce: credential says 18+, signed by an approved issuer, not expired, not revoked - without identifying Sam.",
-    tip: "section 6.2 step 9 - Prove",
     primaryLabel: "Send proof to verifier",
   },
   {
@@ -211,7 +206,6 @@ export const FLOW: FlowStep[] = [
     guideTitle: "Verifier checks the proof",
     guideBody:
       "The verifier confirms the issuer is in the signed trust registry, loads keys and revocation data from did:prism, verifies the proof, and ensures the nonce is unused.",
-    tip: "section 6.2 step 10 - Verify",
     primaryLabel: "Return pass to platform",
   },
   {
@@ -220,8 +214,7 @@ export const FLOW: FlowStep[] = [
     phase: 3,
     guideTitle: "Access granted",
     guideBody:
-      "The verifier returns pass. StreamHouse unlocks Night Harbor and learns nothing else. Next visit can skip issuance (section 6.3).",
-    tip: "section 6.2 step 11 - Result",
+      "The verifier returns pass. StreamHouse unlocks Night Harbor and learns nothing else. Next visit can skip issuance.",
     primaryLabel: "Replay as a new user",
     secondaryLabel: "Try as returning user",
   },
