@@ -168,11 +168,11 @@ export function PlatformSurface({
             </div>
             <div>
               <span>Predicate</span>
-              <strong>ageOver18 >= 1</strong>
+              <strong>{"ageOver18 >= 1"}</strong>
             </div>
             <div>
               <span>Predicate</span>
-              <strong>validUntil >= 202612</strong>
+              <strong>{"validUntil >= 202612"}</strong>
             </div>
             <div>
               <span>Verifier</span>
@@ -283,7 +283,7 @@ export function WalletSurface({
             </p>
             <div className="selfie-frame">
               <div className="selfie-oval" />
-              <span>Move phone - high -> low</span>
+              <span>{"Move phone - high -> low"}</span>
             </div>
           </>
         ) : null}
@@ -383,7 +383,7 @@ export function WalletSurface({
               </span>
               <div>
                 <strong>Presentation request</strong>
-                <span>ageOver18 >= 1 - validUntil - nonce</span>
+                <span>{"ageOver18 >= 1 - validUntil - nonce"}</span>
               </div>
             </div>
             <div className="wallet-chips">
@@ -403,7 +403,7 @@ export function WalletSurface({
               ZKP
             </div>
             <div className="wallet-chips">
-              <span>DIDComm -> verifier</span>
+              <span>{"DIDComm -> verifier"}</span>
               <span>Unlinkable</span>
             </div>
           </>
@@ -446,7 +446,7 @@ export function IssuerSurface({ issuingProgress }: { issuingProgress: number }) 
           Issuer signs ageOver18 + validUntil
         </li>
         <li className={issuingProgress > 92 ? "is-done" : ""}>
-          Deliver signature, rev_reg, witness -> wallet
+          {"Deliver signature, rev_reg, witness -> wallet"}
         </li>
       </ul>
     </div>
