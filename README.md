@@ -1,14 +1,14 @@
 # OpenVerify Guided Prototype
 
-A website-based guided simulation of the **OpenVerify** age-verification user flow from `prototype-ver1.pptx`.
+Website simulation of the **OpenVerify** age-verification user flows from the INFO 4190 final report (§6.2 new user, §6.3 returning user).
 
-You play the viewer across three surfaces:
+## What it walks through
 
-1. **StreamHouse** — browse the catalog and hit an 18+ premiere  
-2. **OpenVerify** — coordinator validates the request and later verifies the proof  
-3. **Wallet** — approve the request, capture ID + selfie, store `ageOver18`, generate a ZKP  
+**New user (§6.2)**  
+StreamHouse age gate → wallet route (ID + selfie) → consent → on-device capture & checks → discard images/DoB → AnonCreds issuance → ask again → presentation request (nonce, `ageOver18`, `validUntil`, chosen verifier) → trust-registry check → ZKP → verifier (did:prism) → unlock
 
-A coach panel on the left explains each step and advances the journey.
+**Returning user (§6.3)**  
+After the first unlock, choose **Try as returning user** to skip issuance and go straight to presentation.
 
 ## Run locally
 
@@ -19,10 +19,4 @@ npm run dev
 
 Open the URL Next.js prints (port **3457**).
 
-## How to use
-
-- Follow the left **guide** prompts, or click highlighted UI (for example the locked Night Harbor title).
-- Phase chips in the header show Request → Issuance → Presentation progress.
-- **Restart** returns to the orientation screen.
-
-This is a front-end walkthrough only — no real identity, wallet, or cryptography runs.
+Front-end walkthrough only — no real identity, wallet, or cryptography.

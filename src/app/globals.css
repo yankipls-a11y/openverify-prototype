@@ -929,6 +929,125 @@
   }
 }
 
+.route-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.route-card {
+  text-align: left;
+  border: 1px solid var(--ov-line);
+  border-radius: 0.95rem;
+  background: white;
+  padding: 0.85rem 0.95rem;
+  display: grid;
+  gap: 0.2rem;
+  cursor: pointer;
+}
+
+.route-card span {
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+}
+
+.route-card.is-preferred {
+  border-color: color-mix(in srgb, var(--ov-signal) 55%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ov-signal) 25%, transparent);
+}
+
+.route-card:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.consent-box {
+  border: 1px solid var(--ov-line);
+  border-radius: 1rem;
+  background: white;
+  padding: 0.95rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+.consent-box ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.discard-grid {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.discard-grid > div {
+  border-radius: 0.75rem;
+  border: 1px solid var(--ov-line);
+  padding: 0.65rem 0.75rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.discard-grid .is-gone {
+  background: #fdecec;
+  color: #8f1f1f;
+  text-decoration: line-through;
+}
+
+.discard-grid .is-kept {
+  background: var(--ov-success-soft);
+  color: var(--ov-success);
+}
+
+.presentation-panel {
+  padding: 1.4rem 1.25rem 1.6rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.presentation-panel h2 {
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+  margin: 0.2rem 0 0.45rem;
+}
+
+.surface-kicker.light,
+.muted-light {
+  color: color-mix(in srgb, white 68%, transparent);
+}
+
+.request-sheet {
+  border: 1px solid color-mix(in srgb, white 12%, transparent);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: color-mix(in srgb, white 5%, transparent);
+}
+
+.request-sheet > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border-top: 1px solid color-mix(in srgb, white 10%, transparent);
+  font-size: 0.9rem;
+}
+
+.request-sheet > div:first-child {
+  border-top: 0;
+}
+
+.request-sheet span {
+  color: color-mix(in srgb, white 55%, transparent);
+}
+
+.screen-note {
+  color: var(--muted-foreground);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
 @media (max-width: 960px) {
   .flow-layout {
     grid-template-columns: 1fr;
