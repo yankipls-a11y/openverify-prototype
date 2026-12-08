@@ -11,7 +11,7 @@ export function IntroSurface() {
         <div className="intro-mark" aria-hidden>
           <ActorGlyph actor="openverify" />
         </div>
-        <p className="surface-kicker">Prototype version 2 · §6.2 / §6.3</p>
+        <p className="surface-kicker">Prototype version 2 - section 6.2 / section 6.3</p>
         <h1>Prove you’re 18+ without handing over your birthday</h1>
         <p>
           New users get a credential once with on-device ID + selfie checks. Returning
@@ -79,7 +79,7 @@ export function PlatformSurface({
             <p>
               {stepId === "ask-again"
                 ? "You have a credential now. Request the 18+ area so the platform can send a presentation request."
-                : "Age-restricted premieres need an OpenVerify proof — not your birthday."}
+                : "Age-restricted premieres need an OpenVerify proof - not your birthday."}
             </p>
           </section>
 
@@ -88,7 +88,7 @@ export function PlatformSurface({
               <div className="title-art art-a" />
               <div className="title-meta">
                 <strong>Cedar Line</strong>
-                <span>Drama · All ages</span>
+                <span>Drama - All ages</span>
               </div>
             </button>
             <button
@@ -112,14 +112,14 @@ export function PlatformSurface({
               </div>
               <div className="title-meta">
                 <strong>Night Harbor</strong>
-                <span>Thriller · Age-restricted</span>
+                <span>Thriller - Age-restricted</span>
               </div>
             </button>
             <button type="button" className="title-card is-open" disabled>
               <div className="title-art art-c" />
               <div className="title-meta">
                 <strong>Paper Kites</strong>
-                <span>Documentary · All ages</span>
+                <span>Documentary - All ages</span>
               </div>
             </button>
           </div>
@@ -135,7 +135,7 @@ export function PlatformSurface({
             <h2>This area needs an age check</h2>
             <p>
               StreamHouse points you to your OpenVerify wallet. Complete verification
-              there — the platform only learns pass or fail later.
+              there - the platform only learns pass or fail later.
             </p>
             <div className="gate-tags">
               <Badge variant="secondary">No birthdate collected</Badge>
@@ -158,21 +158,21 @@ export function PlatformSurface({
             <h2>Proof required for Night Harbor</h2>
             <p className="muted-light">
               StreamHouse chose a verifier from the signed trust registry and attached a
-              one-time nonce. Predicates only — no attributes requested.
+              one-time nonce. Predicates only - no attributes requested.
             </p>
           </div>
           <div className="request-sheet">
             <div>
               <span>Nonce</span>
-              <strong>0xA7F3…91C2</strong>
+              <strong>0xA7F3...91C2</strong>
             </div>
             <div>
               <span>Predicate</span>
-              <strong>ageOver18 ≥ 1</strong>
+              <strong>ageOver18 >= 1</strong>
             </div>
             <div>
               <span>Predicate</span>
-              <strong>validUntil ≥ 202612</strong>
+              <strong>validUntil >= 202612</strong>
             </div>
             <div>
               <span>Verifier</span>
@@ -190,7 +190,7 @@ export function PlatformSurface({
         <section className="watch-panel">
           <div className="watch-stage art-b">
             <button type="button" className="play-btn" aria-label="Play">
-              ▶
+              Play
             </button>
           </div>
           <div>
@@ -235,11 +235,11 @@ export function WalletSurface({
               </button>
               <button type="button" className="route-card" disabled>
                 <strong>Credit card and ID</strong>
-                <span>Simulated later · disabled here</span>
+                <span>Simulated later - disabled here</span>
               </button>
               <button type="button" className="route-card" disabled>
                 <strong>In person (trusted authority)</strong>
-                <span>e.g. ICBC counter · disabled here</span>
+                <span>e.g. ICBC counter - disabled here</span>
               </button>
             </div>
           </>
@@ -278,12 +278,12 @@ export function WalletSurface({
           <>
             <h2>Live selfie angles</h2>
             <p className="phone-copy">
-              Tilt high, then low. Gyroscope confirms the phone moved — blocking still
+              Tilt high, then low. Gyroscope confirms the phone moved - blocking still
               photos and replayed video.
             </p>
             <div className="selfie-frame">
               <div className="selfie-oval" />
-              <span>Move phone · high → low</span>
+              <span>Move phone - high -> low</span>
             </div>
           </>
         ) : null}
@@ -305,7 +305,7 @@ export function WalletSurface({
                 Birthdate read in memory
               </li>
               <li className={checkProgress > 90 ? "is-done" : ""}>
-                Result: pass · ageOver18
+                Result: pass - ageOver18
               </li>
             </ul>
           </>
@@ -319,11 +319,11 @@ export function WalletSurface({
               for processing; the issuer only needs the pass result.
             </p>
             <div className="discard-grid">
-              <div className="is-gone">ID image · deleted</div>
-              <div className="is-gone">Selfies · deleted</div>
-              <div className="is-gone">Exact DoB · deleted</div>
-              <div className="is-kept">Pass result · kept</div>
-              <div className="is-kept">5-year range · temporary</div>
+              <div className="is-gone">ID image - deleted</div>
+              <div className="is-gone">Selfies - deleted</div>
+              <div className="is-gone">Exact DoB - deleted</div>
+              <div className="is-kept">Pass result - kept</div>
+              <div className="is-kept">5-year range - temporary</div>
             </div>
           </>
         ) : null}
@@ -345,7 +345,7 @@ export function WalletSurface({
               </div>
               <div>
                 <span>schema / cred_def</span>
-                <strong>did:prism…</strong>
+                <strong>did:prism...</strong>
               </div>
               <div>
                 <span>rev_reg</span>
@@ -359,7 +359,7 @@ export function WalletSurface({
           <>
             <h2>Checking the verifier</h2>
             <p className="phone-copy">
-              Fetch signed trust registry · verify OpenVerify signature · confirm
+              Fetch signed trust registry - verify OpenVerify signature - confirm
               ov-verifier-03 is listed.
             </p>
             <ul className="issue-list">
@@ -383,7 +383,7 @@ export function WalletSurface({
               </span>
               <div>
                 <strong>Presentation request</strong>
-                <span>ageOver18 ≥ 1 · validUntil · nonce</span>
+                <span>ageOver18 >= 1 - validUntil - nonce</span>
               </div>
             </div>
             <div className="wallet-chips">
@@ -397,13 +397,13 @@ export function WalletSurface({
           <>
             <h2>Building zero-knowledge proof</h2>
             <p className="phone-copy">
-              Bound to nonce 0xA7F3…91C2. Includes non-revocation witness data.
+              Bound to nonce 0xA7F3...91C2. Includes non-revocation witness data.
             </p>
             <div className="zkp-pulse" aria-hidden>
               ZKP
             </div>
             <div className="wallet-chips">
-              <span>DIDComm → verifier</span>
+              <span>DIDComm -> verifier</span>
               <span>Unlinkable</span>
             </div>
           </>
@@ -446,7 +446,7 @@ export function IssuerSurface({ issuingProgress }: { issuingProgress: number }) 
           Issuer signs ageOver18 + validUntil
         </li>
         <li className={issuingProgress > 92 ? "is-done" : ""}>
-          Deliver signature, rev_reg, witness → wallet
+          Deliver signature, rev_reg, witness -> wallet
         </li>
       </ul>
     </div>
@@ -472,7 +472,7 @@ export function VerifierSurface({ checks }: { checks: string[] }) {
         </div>
         <div className="ov-row">
           <span>Nonce</span>
-          <strong>0xA7F3…91C2</strong>
+          <strong>0xA7F3...91C2</strong>
         </div>
         <div className="ov-row">
           <span>Registry</span>

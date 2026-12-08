@@ -15,9 +15,9 @@ const body = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "OpenVerify · Prototype version 2",
+  title: "OpenVerify - Prototype version 2",
   description:
-    "Prototype version 2 — guided OpenVerify user flow matching the INFO 4190 report (§6.2 / §6.3).",
+    "Prototype version 2 - guided OpenVerify user flow matching the INFO 4190 report (section 6.2 / section 6.3).",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

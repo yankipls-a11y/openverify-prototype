@@ -27,10 +27,10 @@ export function GuideRail({
     step.phase === 0
       ? "Orientation"
       : step.phase === 1
-        ? "Phase 1 · Gate"
+        ? "Phase 1 - Gate"
         : step.phase === 2
-          ? "Phase 2 · Issuance"
-          : "Phase 3 · Presentation";
+          ? "Phase 2 - Issuance"
+          : "Phase 3 - Presentation";
 
   return (
     <aside className="guide-rail">
@@ -64,7 +64,7 @@ export function GuideRail({
             </Button>
           ) : null}
           <Button size="lg" onClick={onPrimary} disabled={busy}>
-            {busy ? "Working…" : step.primaryLabel}
+            {busy ? "Working..." : step.primaryLabel}
             {!busy ? <ChevronRight data-icon="inline-end" /> : null}
           </Button>
         </div>

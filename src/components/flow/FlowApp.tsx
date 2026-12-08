@@ -17,9 +17,9 @@ const VERIFY_CHECKS = [
   "Issuer listed in signed trust registry",
   "Issuer keys loaded from did:prism",
   "Revocation status current on did:prism",
-  "ageOver18 ≥ 1 predicate holds",
+  "ageOver18 >= 1 predicate holds",
   "validUntil not expired",
-  "Nonce unused — remembered until expiry",
+  "Nonce unused - remembered until expiry",
 ];
 
 const PHASE_LABEL: Record<1 | 2 | 3, string> = {
@@ -111,7 +111,7 @@ export function FlowApp() {
       return;
     }
 
-    // Returning user leaving the age gate skips issuance (§6.3).
+    // Returning user leaving the age gate skips issuance (section 6.3).
     if (step.id === "age-gate" && hasCredential) {
       goTo(stepIndex("ask-again"));
       return;
@@ -172,8 +172,8 @@ export function FlowApp() {
           <div>
             <p className="flow-brand-name">OpenVerify</p>
             <p className="flow-brand-sub">
-              Prototype version 2 · report §6.2 / §6.3
-              {hasCredential ? " · returning user" : ""}
+              Prototype version 2 - report section 6.2 / section 6.3
+              {hasCredential ? " - returning user" : ""}
             </p>
           </div>
         </div>
