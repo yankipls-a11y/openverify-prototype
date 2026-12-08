@@ -197,7 +197,9 @@ export function PlatformSurface({
             <Badge>Verified access</Badge>
             <h3>Night Harbor</h3>
             <p>
-              Pass only. StreamHouse never received your ID, selfie, or birthdate.
+              Fog rolls in over a closed ferry terminal. A missing cargo, one
+              unreliable witness, and a town that learned to look away - until the
+              tide brings everything back.
             </p>
           </div>
         </section>
