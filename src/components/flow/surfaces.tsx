@@ -139,7 +139,12 @@ export function PlatformSurface({
             </p>
             <div className="gate-tags">
               <Badge variant="secondary">No birthdate collected</Badge>
-              <Badge variant="outline">Open wallet to continue</Badge>
+              <Badge
+                variant="outline"
+                className="border-white/35 bg-white/10 text-white"
+              >
+                Open wallet to continue
+              </Badge>
             </div>
           </div>
           <div className="age-gate-poster art-b" aria-hidden />
